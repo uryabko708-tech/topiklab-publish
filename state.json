@@ -231,9 +231,8 @@
   "at": "2026-11-28T13:30:51.069832+00:00"
  },
  "d2026-11-28-ig_ru-car-fe2646": {
-  "ok": false,
-  "tries": 1,
-  "error": "400 {\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"Не удалось извлечь медиафайл по URI: https://uryabko708-tech.github.io/topiklab-publish/media/24.11-03.12/d2026-11-28-ig_ru-car-fe2646/04.jpg.Чтобы узнать больше, посмотрите раздел об ограничениях в документации для разработчико",
-  "at": "2026-11-29T03:39:38.381576+00:00"
+  "ok": true,
+  "post_id": "18148082041592093",
+  "at": "2026-11-29T04:42:54.818587+00:00"
  }
 }
