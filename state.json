@@ -279,5 +279,16 @@
   "ok": true,
   "post_id": "18243221686321017",
   "at": "2026-12-01T04:35:24.608008+00:00"
+ },
+ "d2026-11-30-th_ru-1400-n13": {
+  "ok": false,
+  "tries": 1,
+  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 18110455118124609 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AAV25Ri4crBlBThnTBMDDPX\"}}",
+  "at": "2026-12-01T06:48:35.789757+00:00"
+ },
+ "d2026-11-30-ig_ru-1500-ac2aa5": {
+  "ok": true,
+  "post_id": "18130004498483742",
+  "at": "2026-12-01T06:48:35.789757+00:00"
  }
 }
