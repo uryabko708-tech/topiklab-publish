@@ -341,5 +341,11 @@
   "ok": true,
   "post_id": "17921201718549638",
   "at": "2026-12-03T11:37:08.125014+00:00"
+ },
+ "d2026-12-02-th_ru-2200-n18": {
+  "ok": false,
+  "tries": 1,
+  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 18110683016124609 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AY66iMtTUskCQFNqOlWblAD\"}}",
+  "at": "2026-12-03T13:39:17.789902+00:00"
  }
 }
