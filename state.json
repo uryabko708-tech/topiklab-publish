@@ -407,5 +407,16 @@
   "ok": true,
   "post_id": "18065942069638623",
   "at": "2026-12-06T16:13:27.664060+00:00"
+ },
+ "d2026-12-07-ig_ru-1500-73da01": {
+  "ok": true,
+  "post_id": "18110211905370921",
+  "at": "2026-12-07T07:12:28.813742+00:00"
+ },
+ "d2026-12-07-th_ru-1500-n05": {
+  "ok": false,
+  "tries": 1,
+  "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 18111072104124609 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AGSbSy-8QGHHftUoV0WTQNo\"}}",
+  "at": "2026-12-07T07:12:28.813742+00:00"
  }
 }
