@@ -33,6 +33,8 @@ jobs:
           TH_RU_TOKEN: ${{ secrets.TH_RU_TOKEN }}
           TH_EN_ID: ${{ secrets.TH_EN_ID }}
           TH_EN_TOKEN: ${{ secrets.TH_EN_TOKEN }}
+          FB_VI_ID: ${{ secrets.FB_VI_ID }}
+          FB_VI_TOKEN: ${{ secrets.FB_VI_TOKEN }}
         run: python publish.py ${{ inputs.check && '--check' || '' }}
       - name: Save state
         run: |

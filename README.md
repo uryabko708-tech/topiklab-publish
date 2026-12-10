@@ -30,3 +30,10 @@
 - Instagram: до 100 публикаций в сутки на аккаунт; картинки только JPEG (build_manifest конвертирует); Reels 9:16, H.264/AAC.
 - Threads: до 250 постов в сутки; тема поста (topic_tag), если API её не примет, пост выйдет без темы.
 - GitHub Actions по расписанию может запускаться с задержкой 5–15 минут.
+
+## Facebook VI (страница TopikLab Tiếng Hàn, аккаунт fb_vi), с 10.12
+1. developers.facebook.com → приложение → Добавить сценарий «Управление всем на странице» (Manage everything on your Page).
+2. Graph API Explorer: выбрать приложение → «Получить маркер пользователя» → разрешения pages_show_list, pages_read_engagement, pages_manage_posts, pages_manage_engagement → Generate.
+3. Отладчик маркеров → «Продлить маркер доступа» (60 дней) → скопировать долгий маркер.
+4. До копирования запустить `python3 set_secret.py --wait fb_vi`: скрипт сам возьмёт маркер страницы (он не истекает) и положит FB_VI_ID, FB_VI_TOKEN в секреты.
+В schedule.json: "account": "fb_vi", типы reel (Reels через video_reels API), image, text. Обложку Reels API не ставит: Facebook выбирает кадр сам.

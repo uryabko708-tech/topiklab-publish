@@ -1,7 +1,8 @@
 """Сохранить маркеры Meta в секреты GitHub, не показывая их.
 Запуск: python3 set_secret.py --wait   → ждёт до 15 минут, пока в буфере обмена появится маркер (Threads: THAA…, Instagram: IGAA…).
 Каждый новый маркер: узнаёт аккаунт по имени, кладёт <ACC>_TOKEN и <ACC>_ID в секреты, очищает буфер.
-Выводит только имя аккаунта и ID. Аккаунты: Threads topiklab → th_ru, topik.lab → th_en; Instagram topiklab.ru → ig_ru, topik.lab → ig_en."""
+Выводит только имя аккаунта и ID. Аккаунты: Threads topiklab → th_ru, topik.lab → th_en; Instagram topiklab.ru → ig_ru, topik.lab → ig_en.
+Facebook VI: python3 set_secret.py --wait fb_vi, потом скопировать маркер пользователя из Graph API Explorer (EAA…)."""
 import json, subprocess, sys, time, urllib.request
 
 REPO = "uryabko708-tech/topiklab-publish"
@@ -15,9 +16,36 @@ def clip():
 IG_IDS = {"17841449517123164": "ig_ru", "17841441289573232": "ig_en"}  # topiklab.ru, topik.lab
 
 
-def save_fb(tok):
-    """Маркер системного пользователя (EAA…): проверяем доступ к каждому аккаунту Instagram через graph.facebook.com."""
+FB_PAGES = {"TopikLab Tiếng Hàn": "fb_vi"}  # имя страницы Facebook → аккаунт
+
+
+def save_pages(tok):
+    """Маркер пользователя Facebook (EAA…, из Graph API Explorer): берём маркеры страниц через /me/accounts.
+    Маркер страницы, полученный из долгого маркера пользователя, не истекает."""
     got = []
+    try:
+        ex = json.loads(urllib.request.urlopen(f"https://graph.facebook.com/v23.0/oauth/access_token_info?access_token={tok}", timeout=30).read())
+        print(f"Маркер пользователя истекает через: {ex.get('expires_in', 'не истекает')} с", flush=True)
+    except Exception:
+        pass
+    try:
+        pages = json.loads(urllib.request.urlopen(f"https://graph.facebook.com/v23.0/me/accounts?fields=id,name,access_token&limit=100&access_token={tok}", timeout=30).read()).get("data", [])
+    except Exception:
+        return got
+    for pg in pages:
+        acc = FB_PAGES.get(pg.get("name"))
+        if not acc or not pg.get("access_token"):
+            continue
+        for name, val in ((f"{acc.upper()}_TOKEN", pg["access_token"]), (f"{acc.upper()}_ID", pg["id"])):
+            subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=val, text=True, check=True, capture_output=True)
+        print(f"OK: {acc} = {pg['name']} (id {pg['id']}), секреты сохранены.", flush=True)
+        got.append(acc)
+    return got
+
+
+def save_fb(tok):
+    """Маркер EAA: сначала страницы Facebook, потом доступ к аккаунтам Instagram через graph.facebook.com."""
+    got = save_pages(tok)
     for iid, acc in IG_IDS.items():
         try:
             me = json.loads(urllib.request.urlopen(f"https://graph.facebook.com/v23.0/{iid}?fields=username&access_token={tok}", timeout=30).read())
@@ -29,7 +57,7 @@ def save_fb(tok):
         got.append(acc)
     subprocess.run(["pbcopy"], input="", text=True)
     if not got:
-        print("Маркер EAA не дал доступа ни к одному аккаунту Instagram.", flush=True)
+        print("Маркер EAA не дал доступа ни к странице Facebook, ни к Instagram.", flush=True)
     return got
 
 
