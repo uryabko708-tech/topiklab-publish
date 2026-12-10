@@ -36,12 +36,20 @@ jobs:
           FB_VI_ID: ${{ secrets.FB_VI_ID }}
           FB_VI_TOKEN: ${{ secrets.FB_VI_TOKEN }}
         run: python publish.py ${{ inputs.check && '--check' || '' }}
+      - name: Threads keyword autoreply
+        if: ${{ !inputs.check }}
+        continue-on-error: true
+        env:
+          TH_RU_ID: ${{ secrets.TH_RU_ID }}
+          TH_RU_TOKEN: ${{ secrets.TH_RU_TOKEN }}
+        run: python autoreply.py
       - name: Save state
         run: |
-          if [ -n "$(git status --porcelain state.json)" ]; then
+          if [ -n "$(git status --porcelain state.json autoreply_state.json)" ]; then
             git config user.name "topiklab-bot"
             git config user.email "bot@users.noreply.github.com"
             git add state.json
+            [ -f autoreply_state.json ] && git add autoreply_state.json
             git commit -m "state: published posts"
             git push
           fi
