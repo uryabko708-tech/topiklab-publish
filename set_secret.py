@@ -25,7 +25,11 @@ def save_pages(tok):
     got = []
     try:
         ex = json.loads(urllib.request.urlopen(f"https://graph.facebook.com/v23.0/oauth/access_token_info?access_token={tok}", timeout=30).read())
-        print(f"Маркер пользователя истекает через: {ex.get('expires_in', 'не истекает')} с", flush=True)
+        left = ex.get("expires_in")
+        if left is not None and int(left) < 86400 * 7:
+            print(f"Короткий маркер (живёт {int(left) // 60} мин): не сохраняю. Продли его в отладчике маркеров и скопируй новый.", flush=True)
+            return got
+        print(f"Маркер пользователя: {'не истекает' if left is None else str(int(left) // 86400) + ' дн.'}", flush=True)
     except Exception:
         pass
     try:
@@ -46,6 +50,8 @@ def save_pages(tok):
 def save_fb(tok):
     """Маркер EAA: сначала страницы Facebook, потом доступ к аккаунтам Instagram через graph.facebook.com."""
     got = save_pages(tok)
+    if set(sys.argv[2:]) == {"fb_vi"}:
+        return got  # ждём только страницу: Instagram не трогаем
     for iid, acc in IG_IDS.items():
         try:
             me = json.loads(urllib.request.urlopen(f"https://graph.facebook.com/v23.0/{iid}?fields=username&access_token={tok}", timeout=30).read())
