@@ -484,5 +484,10 @@
   "tries": 1,
   "error": "400 {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 18111404054124609 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"Ab8b3_8S4rMdcQ0vlN1CVai\"}}",
   "at": "2026-12-10T10:27:39.829702+00:00"
+ },
+ "d2026-12-10-ig_ru-0100-b54359": {
+  "ok": true,
+  "post_id": "17900711655419150",
+  "at": "2026-12-10T16:59:16.628643+00:00"
  }
 }
