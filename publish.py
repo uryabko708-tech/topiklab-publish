@@ -160,7 +160,7 @@ def check():
         try:
             if acc.startswith("fb"):
                 u = call("GET", f"{FB}/{uid}", {"fields": "name", "access_token": tok}).get("name")
-                lim = call("GET", f"{FB}/me/permissions", {"access_token": tok})
+                lim = call("GET", f"{FB}/{uid}/video_reels", {"limit": 1, "fields": "id", "access_token": tok})
             elif acc.startswith("ig"):
                 b = ig_base(tok)
                 u = call("GET", f"{b}/{uid}", {"fields": "username", "access_token": tok}).get("username")
