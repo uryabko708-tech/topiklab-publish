@@ -106,9 +106,14 @@ def post_th(item):
         print(f"  тема не принята ({e}), публикую без темы")
         p.pop("topic_tag")
         cid = call("POST", f"{TH}/{uid}/threads", p)["id"]
-    if item["type"] != "text":
-        time.sleep(30)  # Meta советует подождать обработку медиа
-    return call("POST", f"{TH}/{uid}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
+    time.sleep(30 if item["type"] != "text" else 8)  # Meta советует подождать обработку; текст без паузы давал «Media Not Found» (10.12, 12.12)
+    for k in range(4):
+        try:
+            return call("POST", f"{TH}/{uid}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
+        except RuntimeError as e:
+            if "4279009" not in str(e) or k == 3:
+                raise
+            time.sleep(15)
 
 
 def fb_upload(vid, tok, url):

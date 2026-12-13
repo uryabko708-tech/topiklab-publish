@@ -1093,7 +1093,7 @@
   "id": "d2026-12-12-th_ru-1500-n15",
   "account": "th_ru",
   "type": "text",
-  "time": "2026-12-12T15:00",
+  "time": "2026-12-13T20:00",
   "topic": "Корея",
   "caption": "В Корее верят: если в первый снег встретиться с тем, кто нравится, любовь сбудется. В дорамах ради этого бегут через весь город.\n\n첫눈 = первый снег\n\nУ вас он уже выпал?"
  },
@@ -1255,5 +1255,137 @@
   "time": "2026-12-21T15:00",
   "topic": "Корея",
   "caption": "Можно ли звать корейского коллегу просто по имени?\n\nЧасто нет: обращаются по должности. 팀장님 (руководитель команды), 과장님 (менеджер). Старшего коллегу могут звать 선배.\n\nКак обращаются к начальнику у тебя на работе?"
+ },
+ {
+  "id": "d2026-12-13-ig_ru-1800-d65e18",
+  "account": "ig_ru",
+  "type": "reel",
+  "time": "2026-12-13T18:00",
+  "title": "14.12-1800 떡이 в сцене Ванная 6 слов",
+  "caption": "떡이 в ванной: 6 слов, которые пригодятся каждое утро 🚿\nСколько из 6 знаешь? Пиши в комментариях\nФайл в Telegram, ссылка в профиле\nСохрани 📌\n#корейскийязык #корейский #topik #учукорейский",
+  "media": [
+   "media/13-19.12/ig_ru-1213.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-14-ig_ru-1800-538547",
+  "account": "ig_ru",
+  "type": "reel",
+  "time": "2026-12-14T18:00",
+  "title": "15.12-1800 떡이 в сцене Кухня 6 слов",
+  "caption": "떡이 на кухне: 6 слов для готовки и мытья посуды 🍳\nСколько из 6 знаешь? Пиши в комментариях\nФайл в Telegram, ссылка в профиле\nСохрани 📌\n#корейскийязык #корейский #topik #учукорейский",
+  "media": [
+   "media/13-19.12/ig_ru-1214.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-16-ig_ru-1800-3e7332",
+  "account": "ig_ru",
+  "type": "reel",
+  "time": "2026-12-16T18:00",
+  "title": "17.12-1800 떡이 в сцене Жильё 6 слов",
+  "caption": "떡이 ищет жильё: 6 слов из объявления и договора 🔑\nСколько из 6 знаешь? Пиши в комментариях\nФайл в Telegram, ссылка в профиле\nСохрани 📌\n#корейскийязык #корейский #topik #учукорейский",
+  "media": [
+   "media/13-19.12/ig_ru-1216.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-18-ig_ru-1800-62cdd0",
+  "account": "ig_ru",
+  "type": "reel",
+  "time": "2026-12-18T18:00",
+  "title": "19.12-1800 떡이 в сцене Экзамен 6 слов",
+  "caption": "떡이 на экзамене: 6 слов, которые услышишь в зале ✏️\nСколько из 6 знаешь? Пиши в комментариях\nФайл в Telegram, ссылка в профиле\nСохрани 📌\n#корейскийязык #корейский #topik #учукорейский",
+  "media": [
+   "media/13-19.12/ig_ru-1218.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-19-ig_ru-1800-277b93",
+  "account": "ig_ru",
+  "type": "reel",
+  "time": "2026-12-19T18:00",
+  "title": "20.12-1800 떡이 в сцене Комната 6 слов",
+  "caption": "떡이 в комнате: 6 слов про твой угол в общежитии 🛏\nСколько из 6 знаешь? Пиши в комментариях\nФайл в Telegram, ссылка в профиле\nСохрани 📌\n#корейскийязык #корейский #topik #учукорейский",
+  "media": [
+   "media/13-19.12/ig_ru-1219.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-13-fb_vi-2200-e38b10",
+  "account": "fb_vi",
+  "type": "reel",
+  "time": "2026-12-13T22:00",
+  "title": "14.12-2200 Bài 2 Hiểu nghĩa",
+  "caption": "Bài 2: câu cần dùng khi làm việc và sống ở Hàn Quốc 🇰🇷\nBạn hiểu được câu này không? Bình luận nhé.\nLưu lại 📌\n#họctiếnghàn #topik #tiếnghàn #eps",
+  "media": [
+   "media/13-19.12/fb_vi-1213.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-14-fb_vi-2200-f5a674",
+  "account": "fb_vi",
+  "type": "reel",
+  "time": "2026-12-14T22:00",
+  "title": "15.12-2200 Bài 3 Không khỏe",
+  "caption": "Bài 3: câu cần dùng khi làm việc và sống ở Hàn Quốc 🇰🇷\nBạn hiểu được câu này không? Bình luận nhé.\nLưu lại 📌\n#họctiếnghàn #topik #tiếnghàn #eps",
+  "media": [
+   "media/13-19.12/fb_vi-1214.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-15-fb_vi-2200-790721",
+  "account": "fb_vi",
+  "type": "reel",
+  "time": "2026-12-15T22:00",
+  "title": "16.12-2200 Bài 4 Tiền lương",
+  "caption": "Bài 4: câu cần dùng khi làm việc và sống ở Hàn Quốc 🇰🇷\nBạn hiểu được câu này không? Bình luận nhé.\nLưu lại 📌\n#họctiếnghàn #topik #tiếnghàn #eps",
+  "media": [
+   "media/13-19.12/fb_vi-1215.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-16-fb_vi-2200-a0fbd7",
+  "account": "fb_vi",
+  "type": "reel",
+  "time": "2026-12-16T22:00",
+  "title": "17.12-2200 Bài 5 Máy hỏng",
+  "caption": "Bài 5: câu cần dùng khi làm việc và sống ở Hàn Quốc 🇰🇷\nBạn hiểu được câu này không? Bình luận nhé.\nLưu lại 📌\n#họctiếnghàn #topik #tiếnghàn #eps",
+  "media": [
+   "media/13-19.12/fb_vi-1216.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-17-fb_vi-2200-e77fbe",
+  "account": "fb_vi",
+  "type": "reel",
+  "time": "2026-12-17T22:00",
+  "title": "18.12-2200 Bài 6 Về sớm",
+  "caption": "Bài 6: câu cần dùng khi làm việc và sống ở Hàn Quốc 🇰🇷\nBạn hiểu được câu này không? Bình luận nhé.\nLưu lại 📌\n#họctiếnghàn #topik #tiếnghàn #eps",
+  "media": [
+   "media/13-19.12/fb_vi-1217.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-18-fb_vi-2200-b7378b",
+  "account": "fb_vi",
+  "type": "reel",
+  "time": "2026-12-18T22:00",
+  "title": "19.12-2200 Bài 7 Hết nước",
+  "caption": "Bài 7: câu cần dùng khi làm việc và sống ở Hàn Quốc 🇰🇷\nBạn hiểu được câu này không? Bình luận nhé.\nLưu lại 📌\n#họctiếnghàn #topik #tiếnghàn #eps",
+  "media": [
+   "media/13-19.12/fb_vi-1218.mp4"
+  ]
+ },
+ {
+  "id": "d2026-12-19-fb_vi-2200-7f9feb",
+  "account": "fb_vi",
+  "type": "reel",
+  "time": "2026-12-19T22:00",
+  "title": "20.12-2200 Bài 8 Tai nạn",
+  "caption": "Bài 8: câu cần dùng khi làm việc và sống ở Hàn Quốc 🇰🇷\nBạn hiểu được câu này không? Bình luận nhé.\nLưu lại 📌\n#họctiếnghàn #topik #tiếnghàn #eps",
+  "media": [
+   "media/13-19.12/fb_vi-1219.mp4"
+  ]
  }
 ]
