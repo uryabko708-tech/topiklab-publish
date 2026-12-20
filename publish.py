@@ -18,7 +18,7 @@ IG = "https://graph.instagram.com/v23.0"
 TH = "https://graph.threads.net/v1.0"
 FB = "https://graph.facebook.com/v23.0"
 DRY = "--dry" in sys.argv
-WINDOW = timedelta(hours=3)
+WINDOW = timedelta(hours=8)  # GitHub cron бывает раз в 3–7 ч; Мак-триггер (launchd) даёт точное время, когда Мак не спит
 
 
 def call(method, url, params):
