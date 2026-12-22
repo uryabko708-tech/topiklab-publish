@@ -1401,5 +1401,27 @@
     "media": [
       "media/22-24.12/fb_vi-1222-airport.mp4"
     ]
+  },
+  {
+    "id": "d2026-12-28-fb_vi-2330-cafe",
+    "account": "fb_vi",
+    "type": "reel",
+    "time": "2026-12-28T23:30",
+    "title": "28.12-2330 VI cafe",
+    "caption": "Ở quán cà phê Hàn Quốc. Nhân viên hỏi gì? Nghe và chọn trước khi có đáp án.\n\nBạn mất điểm ở đâu trong TOPIK I? Làm bài kiểm tra 6 phút (bài kiểm tra bằng tiếng Anh):\nhttps://lead.topiklab.com/topik1/?lang=en&utm_source=facebook&utm_medium=organic&utm_campaign=winter_vi&utm_content=fb_vi_02\n#tienghan #hoctienghan #topik",
+    "media": [
+      "media/22-24.12/fb_vi-1228-cafe.mp4"
+    ]
+  },
+  {
+    "id": "d2026-12-30-fb_vi-2330-delivery",
+    "account": "fb_vi",
+    "type": "reel",
+    "time": "2026-12-30T23:30",
+    "title": "30.12-2330 VI delivery",
+    "caption": "Shipper gọi điện. Anh ấy hỏi gì? Nghe và chọn trước khi có đáp án.\n\nBạn mất điểm ở đâu trong TOPIK I? Làm bài kiểm tra 6 phút (bài kiểm tra bằng tiếng Anh):\nhttps://lead.topiklab.com/topik1/?lang=en&utm_source=facebook&utm_medium=organic&utm_campaign=winter_vi&utm_content=fb_vi_03\n#tienghan #hoctienghan #topik",
+    "media": [
+      "media/22-24.12/fb_vi-1230-delivery.mp4"
+    ]
   }
 ]
