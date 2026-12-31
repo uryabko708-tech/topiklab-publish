@@ -1491,50 +1491,6 @@
     ]
   },
   {
-    "id": "d2027-01-01-ig_ru-1800-chek",
-    "account": "ig_ru",
-    "type": "reel",
-    "time": "2027-01-01T18:00",
-    "title": "01.01-1800 На слух чек",
-    "caption": "Как вежливо отказаться от чека? Реши до ответа в ролике.\n\nГде ты теряешь баллы на TOPIK I? Тест за 6 минут на сайте lead.topiklab.com: выбери TOPIK I.\n#корейскийязык #topik #корейский #учукорейский",
-    "media": [
-      "media/25.12-04.01/ig_ru-0101-chek.mp4"
-    ]
-  },
-  {
-    "id": "d2027-01-02-ig_ru-1800-vdvoe",
-    "account": "ig_ru",
-    "type": "reel",
-    "time": "2027-01-02T18:00",
-    "title": "02.01-1800 Письмо 53 вдвое",
-    "caption": "늘었다 или 줄었다? Где ошибаешься ты? Ответ в ролике.\n\nГде ты теряешь баллы на TOPIK II? Тест за 10 минут на сайте lead.topiklab.com: выбери TOPIK II.\n#корейскийязык #topik #корейский #учукорейский",
-    "media": [
-      "media/25.12-04.01/ig_ru-0102-vdvoe.mp4"
-    ]
-  },
-  {
-    "id": "d2027-01-03-ig_ru-1800-biblioteka",
-    "account": "ig_ru",
-    "type": "reel",
-    "time": "2027-01-03T18:00",
-    "title": "03.01-1800 Таймер библиотека",
-    "caption": "Где идёт разговор? Успей до конца таймера.\n\nГде ты теряешь баллы на TOPIK I? Тест за 6 минут на сайте lead.topiklab.com: выбери TOPIK I.\n#корейскийязык #topik #корейский #учукорейский",
-    "media": [
-      "media/25.12-04.01/ig_ru-0103-biblioteka.mp4"
-    ]
-  },
-  {
-    "id": "d2027-01-04-ig_ru-1800-geureondedo",
-    "account": "ig_ru",
-    "type": "reel",
-    "time": "2027-01-04T18:00",
-    "title": "04.01-1800 Ловушка 그런데도",
-    "caption": "따라서 или 그런데도? Реши до ответа в ролике.\n\nГде ты теряешь баллы на TOPIK II? Тест за 10 минут на сайте lead.topiklab.com: выбери TOPIK II.\n#корейскийязык #topik #корейский #учукорейский",
-    "media": [
-      "media/25.12-04.01/ig_ru-0104-geureondedo.mp4"
-    ]
-  },
-  {
     "id": "d2026-12-23-fb_vi-2330-train",
     "account": "fb_vi",
     "type": "reel",
@@ -1664,6 +1620,94 @@
     "caption": "따라서, 그런데도 hay 예를 들면? Điền vào chỗ trống trước khi có đáp án.\n\nBạn mất điểm ở đâu trong TOPIK II? Làm bài kiểm tra 10 phút (bài kiểm tra bằng tiếng Anh):\nhttps://lead.topiklab.com/topik2/?lang=en&utm_source=facebook&utm_medium=organic&utm_campaign=winter_vi&utm_content=fb_vi_15\n#tienghan #hoctienghan #topik",
     "media": [
       "media/vi-23.12-04.01/fb_vi-0104-even-so.mp4"
+    ]
+  },
+  {
+    "id": "d2026-12-31-ig_ru-1800-neostro",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2026-12-31T18:00",
+    "title": "31.12-1800 Вообще не остро",
+    "caption": "새해 복 많이 받으세요! 🎄 С наступающим! Желаем в новом году понимать корейский с первой попытки. Особенно когда вам говорят, что блюдо совсем не острое 🌶️\n\nПроверь себя на lead.topiklab.com → TOPIK I · 6 минут\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-1231-neostro.mp4"
+    ]
+  },
+  {
+    "id": "d2027-01-01-ig_ru-1800-lestnica",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2027-01-01T18:00",
+    "title": "01.01-1800 Лестница понимания",
+    "caption": "На какой из шести фраз ты перестал понимать корейский? Напиши номер.\n\nВыбери свой тест на lead.topiklab.com\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-0101-lestnica.mp4"
+    ]
+  },
+  {
+    "id": "d2027-01-02-ig_ru-1800-vret",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2027-01-02T18:00",
+    "title": "02.01-1800 Кто врёт?",
+    "caption": "В доме погас свет. Чья история не сходится? Проверь себя до развязки.\n\nПроверь себя на lead.topiklab.com → TOPIK I · 6 минут\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-0102-kto-vret.mp4"
+    ]
+  },
+  {
+    "id": "d2027-01-03-ig_ru-1800-cena",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2027-01-03T18:00",
+    "title": "03.01-1800 Цена ошибки",
+    "caption": "Сколько спишут за отмену сегодня? Одно слово решает, вернут ли все деньги.\n\nПроверь себя на lead.topiklab.com → TOPIK II · 10 минут\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-0103-cena.mp4"
+    ]
+  },
+  {
+    "id": "d2027-01-04-ig_ru-1800-med",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2027-01-04T18:00",
+    "title": "04.01-1800 Мёд и тёплая вода",
+    "caption": "Включи звук. Сможешь повторить по-корейски каждое действие?\n\nПроверь себя на lead.topiklab.com → TOPIK I · 6 минут\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-0104-med.mp4"
+    ]
+  },
+  {
+    "id": "d2027-01-05-ig_ru-1800-vybyvanie",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2027-01-05T18:00",
+    "title": "05.01-1800 На выбывание",
+    "caption": "На каком слове вылетел? Если дошёл до конца, напиши последнее по-корейски.\n\nПроверь себя на lead.topiklab.com → TOPIK I · 6 минут\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-0105-vybyvanie.mp4"
+    ]
+  },
+  {
+    "id": "d2027-01-06-ig_ru-1800-taksi",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2027-01-06T18:00",
+    "title": "06.01-1800 Такси без субтитров",
+    "caption": "Куда повернёт водитель? Послушай один раз с закрытыми глазами.\n\nПроверь себя на lead.topiklab.com → TOPIK II · 10 минут\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-0106-taksi.mp4"
+    ]
+  },
+  {
+    "id": "d2027-01-07-ig_ru-1800-lovushki",
+    "account": "ig_ru",
+    "type": "reel",
+    "time": "2027-01-07T18:00",
+    "title": "07.01-1800 Разбор задания",
+    "caption": "Бассейн упоминается дважды. Почему ответ всё равно другой? Смотри на слова, которые уточняют время.\n\nПроверь себя на lead.topiklab.com → TOPIK I · 6 минут\n\nИИ-озвучка · #корейскийязык #TOPIK",
+    "media": [
+      "media/31.12-07.01/ig_ru-0107-lovushki.mp4"
     ]
   }
 ]
